@@ -1,0 +1,93 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #dfe9f3, #ffffff);
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    text-align: center;
+}
+
+/* Input */
+.input-section {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input, select {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    background: #0079bf;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #005f99;
+}
+
+/* Board */
+.board {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+/* Column */
+.column {
+    background: #ebecf0;
+    padding: 15px;
+    border-radius: 10px;
+    width: 300px;
+    min-height: 300px;
+}
+
+.column h3 {
+    text-align: center;
+}
+
+/* Card */
+.card {
+    background: white;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    cursor: grab;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    transition: 0.2s;
+}
+
+.card:hover {
+    transform: scale(1.02);
+}
+
+/* Completed */
+.done {
+    background: #d4edda;
+    text-decoration: line-through;
+}
+
+/* Due date */
+small {
+    display: block;
+    color: gray;
+}
+
+/* Delete button */
+.delete-btn {
+    background: red;
+    color: white;
+    margin-top: 5px;
+    padding: 5px;
+    border-radius: 5px;
+}

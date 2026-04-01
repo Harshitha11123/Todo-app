@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Pro To-Do Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Task Board</h1>
+
+<div class="input-section">
+    <input type="text" id="taskInput" placeholder="Enter task...">
+    <input type="date" id="dueDate">
+    <select id="status">
+        <option value="todo">To Do</option>
+        <option value="progress">In Progress</option>
+        <option value="done">Done</option>
+    </select>
+    <button onclick="addTask()">Add</button>
+</div>
+
+<div class="board">
+
+    <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+        <h3>To Do</h3>
+        <div id="todo"></div>
+    </div>
+
+    <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+        <h3>In Progress</h3>
+        <div id="progress"></div>
+    </div>
+
+    <div class="column" ondrop="drop(event)" ondragover="allowDrop(event)">
+        <h3>Done</h3>
+        <div id="done"></div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
